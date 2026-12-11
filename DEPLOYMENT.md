@@ -3,7 +3,8 @@
 ## 目前狀態（2026-12-11）
 - ✅ 本機建置與測試通過；本機 git repository 已初始化並 commit
 - ❌ 尚未建立 GitHub Repository、尚未推送、**網站尚未上線**
-- 原因：本機未安裝 GitHub CLI（gh），且建立 Public repository 需使用者確認
+- 原因：本機未安裝 GitHub CLI（gh）
+- 使用者決定（2026-12-11）：repository 設為 **Private**；需先確認帳號方案支援 private repo 的 Pages
 
 ## 預計位置
 - Repository：https://github.com/CC-RKive/calculus-lab
@@ -18,7 +19,7 @@
    ```
 2. 建立 repository 並推送（確認可見性後）：
    ```bash
-   gh repo create CC-RKive/calculus-lab --public --source . --remote origin --push
+   gh repo create CC-RKive/calculus-lab --private --source . --remote origin --push
    ```
 3. GitHub → Settings → Pages → Source 選 **GitHub Actions**（或 `gh api -X POST repos/CC-RKive/calculus-lab/pages -f build_type=workflow`）。
 4. 等待 `.github/workflows/deploy.yml` 完成，開啟網站驗證首頁、深層連結（`#/courses`）、實驗室、作答紀錄。
