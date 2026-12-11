@@ -1,0 +1,1057 @@
+[
+  {
+    "id": "3b1b-essence",
+    "title": "Essence of Calculus",
+    "author": "Grant Sanderson",
+    "institution": "3Blue1Brown",
+    "officialUrl": "https://www.3blue1brown.com/",
+    "resourceUrl": "https://www.3blue1brown.com/topics/calculus",
+    "language": "en",
+    "resourceType": "video-series",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m06",
+      "m09"
+    ],
+    "relatedLessons": [
+      "m03-intuition",
+      "m04-definition",
+      "m04-chain"
+    ],
+    "estimatedStudyTime": "約 3 小時（11 集，依搜尋結果的章節清單）",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "以動畫建立導數、積分、極限與泰勒級數的幾何直覺",
+      "每集短（約 10–20 分鐘），適合在學習新觀念前觀看"
+    ],
+    "limitations": [
+      "不是完整課程，沒有系統練習題",
+      "計算技巧著墨少，需搭配教科書練習"
+    ],
+    "recommendationReason": "最適合「先理解為什麼」：在本站對應課程前後觀看，可強化直覺。",
+    "communityEvidence": [
+      "c9"
+    ],
+    "license": "© 3Blue1Brown；以官方網站／YouTube 連結觀看，不重製內容",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "數學動畫",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "mit-1801sc",
+    "title": "18.01SC Single Variable Calculus (Fall 2010)",
+    "author": "David Jerison",
+    "institution": "MIT OpenCourseWare",
+    "officialUrl": "https://ocw.mit.edu/",
+    "resourceUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "language": "en",
+    "resourceType": "video-course",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "約 40 小時講課＋習題",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": true,
+    "strengths": [
+      "完整大學單變數微積分：講課影片、習題與解答、考試",
+      "\"SC\"（Scholar）版本專為自學者設計"
+    ],
+    "limitations": [
+      "節奏與難度為 MIT 大一程度，零基礎者可能吃力",
+      "影片為 2007–2010 年錄製"
+    ],
+    "recommendationReason": "需要完整、嚴謹的大學課程與附解答的習題時的首選之一。",
+    "communityEvidence": [],
+    "license": "CC BY-NC-SA（依第三方鏡像引用格式；正式使用前請於 ocw.mit.edu 課程頁尾確認）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "大學開放式課程",
+      "英文課程",
+      "練習題庫"
+    ]
+  },
+  {
+    "id": "mit-1802sc",
+    "title": "18.02SC Multivariable Calculus (Fall 2010)",
+    "author": "Denis Auroux",
+    "institution": "MIT OpenCourseWare",
+    "officialUrl": "https://ocw.mit.edu/",
+    "resourceUrl": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "language": "en",
+    "resourceType": "video-course",
+    "difficulty": "advanced",
+    "relatedModules": [
+      "m11"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "約 40 小時",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": true,
+    "strengths": [
+      "完整多變數微積分課程",
+      "包含向量微積分三大定理"
+    ],
+    "limitations": [
+      "需要單變數微積分與基本向量／矩陣觀念"
+    ],
+    "recommendationReason": "Stage 4 的主要完整課程候選。",
+    "communityEvidence": [],
+    "license": "MIT OCW 通常採 CC BY-NC-SA；尚未逐頁確認",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "大學開放式課程",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "strang-calculus",
+    "title": "Calculus (Online Textbook, RES.18-001)",
+    "author": "Gilbert Strang",
+    "institution": "MIT OpenCourseWare / Wellesley-Cambridge Press",
+    "officialUrl": "https://ocw.mit.edu/",
+    "resourceUrl": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/",
+    "language": "en",
+    "resourceType": "textbook-free",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "自訂進度",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "免費完整教科書，涵蓋單變數與多變數",
+      "重視應用"
+    ],
+    "limitations": [
+      "排版較舊；部分習題無完整解答"
+    ],
+    "recommendationReason": "免費且授權明確的完整教科書，適合作為理論參考。",
+    "communityEvidence": [],
+    "license": "CC BY-NC-SA（OCW 資源頁標示）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "免費教科書",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "strang-highlights",
+    "title": "Highlights of Calculus (RES.18-005)",
+    "author": "Gilbert Strang",
+    "institution": "MIT OpenCourseWare",
+    "officialUrl": "https://ocw.mit.edu/",
+    "resourceUrl": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/",
+    "language": "en",
+    "resourceType": "video-series",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m04",
+      "m06",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "約 5 小時",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "短片介紹微積分的核心想法與重要性",
+      "適合高中生與任何需要理解微積分的人（官方描述）"
+    ],
+    "limitations": [
+      "概覽性質，不能取代完整課程"
+    ],
+    "recommendationReason": "想用較短時間看懂「微積分在做什麼」時的選擇。",
+    "communityEvidence": [],
+    "license": "MIT OCW（授權請於課程頁確認）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "大學開放式課程",
+      "英文課程",
+      "數學動畫"
+    ]
+  },
+  {
+    "id": "openstax-calc1",
+    "title": "Calculus Volume 1",
+    "author": "Gilbert Strang, Edwin Herman 等",
+    "institution": "OpenStax（Rice University）",
+    "officialUrl": "https://openstax.org/",
+    "resourceUrl": "https://openstax.org/books/calculus-volume-1/pages/index",
+    "language": "en",
+    "resourceType": "textbook-free",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "免費、現代排版的大學教科書",
+      "大量習題，奇數題附答案"
+    ],
+    "limitations": [
+      "解答不完整；文字偏教科書式，缺少互動"
+    ],
+    "recommendationReason": "免費教科書中最適合作為 Calculus I 練習與閱讀主軸的選擇之一。",
+    "communityEvidence": [],
+    "license": "CC BY-NC-SA 4.0（OpenStax 官方頁面；需依其指定格式署名；OpenStax 名稱與商標不在授權範圍內）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "免費教科書",
+      "英文課程",
+      "練習題庫"
+    ]
+  },
+  {
+    "id": "openstax-calc2",
+    "title": "Calculus Volume 2",
+    "author": "Gilbert Strang, Edwin Herman 等",
+    "institution": "OpenStax（Rice University）",
+    "officialUrl": "https://openstax.org/",
+    "resourceUrl": "https://openstax.org/books/calculus-volume-2/pages/index",
+    "language": "en",
+    "resourceType": "textbook-free",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "涵蓋積分技巧、級數、參數與極座標"
+    ],
+    "limitations": [
+      "同 Volume 1"
+    ],
+    "recommendationReason": "Calculus II 的免費教科書主軸。",
+    "communityEvidence": [],
+    "license": "預期同 Volume 1（CC BY-NC-SA 4.0）；尚未逐冊確認",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "免費教科書",
+      "英文課程",
+      "練習題庫"
+    ]
+  },
+  {
+    "id": "openstax-calc3",
+    "title": "Calculus Volume 3",
+    "author": "Gilbert Strang, Edwin Herman 等",
+    "institution": "OpenStax（Rice University）",
+    "officialUrl": "https://openstax.org/",
+    "resourceUrl": "https://openstax.org/books/calculus-volume-3/pages/index",
+    "language": "en",
+    "resourceType": "textbook-free",
+    "difficulty": "advanced",
+    "relatedModules": [
+      "m11",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "涵蓋多變數與向量微積分"
+    ],
+    "limitations": [
+      "同 Volume 1"
+    ],
+    "recommendationReason": "Calculus III 的免費教科書主軸。",
+    "communityEvidence": [],
+    "license": "預期同 Volume 1（CC BY-NC-SA 4.0）；尚未逐冊確認",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "免費教科書",
+      "英文課程",
+      "練習題庫"
+    ]
+  },
+  {
+    "id": "pauls-notes",
+    "title": "Paul's Online Math Notes",
+    "author": "Paul Dawkins",
+    "institution": "Lamar University",
+    "officialUrl": "https://tutorial.math.lamar.edu/",
+    "resourceUrl": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+    "language": "en",
+    "resourceType": "lecture-notes",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "依需要查閱",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": true,
+    "strengths": [
+      "清楚的講義與大量附完整解答的練習題",
+      "涵蓋 Algebra 到 Calculus III 與微分方程"
+    ],
+    "limitations": [
+      "純文字講義，沒有影片與互動",
+      "內容受著作權保護，不可重製"
+    ],
+    "recommendationReason": "查詢某個計算技巧的步驟、找附解答的額外練習時最方便。",
+    "communityEvidence": [],
+    "license": "© Paul Dawkins；依網站 Terms of Use，商業使用需書面同意。本站僅連結，不重製。",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "練習題庫",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "prof-leonard",
+    "title": "Professor Leonard — Calculus 1/2/3 lectures",
+    "author": "Professor Leonard",
+    "institution": "YouTube",
+    "officialUrl": "https://www.youtube.com/@ProfessorLeonard",
+    "resourceUrl": "https://www.youtube.com/@ProfessorLeonard",
+    "language": "en",
+    "resourceType": "video-course",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m01",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "每門約 30–50 小時影片",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "完整課堂式講解，例題多、步驟詳細",
+      "節奏慢，不容易跟丟（社群評論）"
+    ],
+    "limitations": [
+      "單支影片很長（常超過 1 小時）",
+      "沒有官方附帶的練習系統"
+    ],
+    "recommendationReason": "需要「像上課一樣」被完整講解時的選擇；建議只看與目前課程對應的片段。",
+    "communityEvidence": [
+      "c5",
+      "c6"
+    ],
+    "license": "© Professor Leonard；以 YouTube 連結觀看",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "英文課程",
+      "大學開放式課程"
+    ]
+  },
+  {
+    "id": "khan-calculus",
+    "title": "Khan Academy — Calculus",
+    "author": "Khan Academy",
+    "institution": "Khan Academy",
+    "officialUrl": "https://www.khanacademy.org/",
+    "resourceUrl": "https://www.khanacademy.org/math/calculus-1",
+    "language": "multi",
+    "resourceType": "platform",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m11"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "自訂進度",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": true,
+    "strengths": [
+      "短影片＋即時回饋練習題",
+      "從先備數學到微積分的完整路徑"
+    ],
+    "limitations": [
+      "題目深度有限，缺少證明與挑戰題"
+    ],
+    "recommendationReason": "需要大量基礎練習與即時回饋時的首選。",
+    "communityEvidence": [],
+    "license": "Khan Academy 服務條款（部分內容為 CC BY-NC-SA；請以官方頁面為準）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "練習題庫",
+      "英文課程",
+      "中文課程"
+    ]
+  },
+  {
+    "id": "organic-chem-tutor",
+    "title": "The Organic Chemistry Tutor — Calculus",
+    "author": "The Organic Chemistry Tutor",
+    "institution": "YouTube",
+    "officialUrl": "https://www.youtube.com/@TheOrganicChemistryTutor",
+    "resourceUrl": "https://www.youtube.com/@TheOrganicChemistryTutor",
+    "language": "en",
+    "resourceType": "video-series",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "依需要查閱",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "大量題型示範影片，適合解題前快速複習"
+    ],
+    "limitations": [
+      "偏重解題程序，觀念推導較少"
+    ],
+    "recommendationReason": "考前或卡在某一類題型時查詢。",
+    "communityEvidence": [],
+    "license": "© 頻道作者；以 YouTube 連結觀看",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "英文課程",
+      "練習題庫"
+    ]
+  },
+  {
+    "id": "patrickjmt",
+    "title": "PatrickJMT — Calculus videos",
+    "author": "Patrick Jones",
+    "institution": "YouTube / patrickjmt.com",
+    "officialUrl": "https://patrickjmt.com/",
+    "resourceUrl": "https://patrickjmt.com/",
+    "language": "en",
+    "resourceType": "video-series",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "依需要查閱",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "短小的單題解題影片"
+    ],
+    "limitations": [
+      "以題目示範為主，不是系統課程"
+    ],
+    "recommendationReason": "需要一題一題看解題過程時使用。",
+    "communityEvidence": [],
+    "license": "© Patrick Jones",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "英文課程",
+      "練習題庫"
+    ]
+  },
+  {
+    "id": "desmos",
+    "title": "Desmos Graphing Calculator",
+    "author": "Desmos Studio",
+    "institution": "Desmos",
+    "officialUrl": "https://www.desmos.com/",
+    "resourceUrl": "https://www.desmos.com/calculator",
+    "language": "multi",
+    "resourceType": "interactive-tool",
+    "difficulty": "mixed",
+    "relatedModules": [
+      "m01",
+      "m02",
+      "m03",
+      "m04",
+      "m06",
+      "m10"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "—",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "快速繪圖、滑桿參數、適合自行探索"
+    ],
+    "limitations": [
+      "需自行設計探索，沒有課程引導"
+    ],
+    "recommendationReason": "在本站實驗室之外自由驗證圖形的工具。",
+    "communityEvidence": [],
+    "license": "Desmos 服務條款",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "數學視覺化工具"
+    ]
+  },
+  {
+    "id": "geogebra",
+    "title": "GeoGebra",
+    "author": "GeoGebra",
+    "institution": "GeoGebra",
+    "officialUrl": "https://www.geogebra.org/",
+    "resourceUrl": "https://www.geogebra.org/calculator",
+    "language": "multi",
+    "resourceType": "interactive-tool",
+    "difficulty": "mixed",
+    "relatedModules": [
+      "m01",
+      "m02",
+      "m04",
+      "m06",
+      "m11"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "—",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "2D/3D 繪圖、幾何作圖與 CAS",
+      "有大量社群製作的互動教材"
+    ],
+    "limitations": [
+      "介面功能多，初學者需要時間熟悉"
+    ],
+    "recommendationReason": "需要 3D 圖形或符號運算時的工具。",
+    "communityEvidence": [],
+    "license": "GeoGebra 授權條款（非商業使用免費；請以官方為準）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "數學視覺化工具"
+    ]
+  },
+  {
+    "id": "active-calculus",
+    "title": "Active Calculus",
+    "author": "Matt Boelkins 等",
+    "institution": "Grand Valley State University",
+    "officialUrl": "https://activecalculus.org/",
+    "resourceUrl": "https://activecalculus.org/",
+    "language": "en",
+    "resourceType": "textbook-free",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m11"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "以「先活動、再定義」的主動學習設計",
+      "開放原始碼"
+    ],
+    "limitations": [
+      "部分練習無完整解答"
+    ],
+    "recommendationReason": "喜歡先動手探索再讀定義的學習者。",
+    "communityEvidence": [],
+    "license": "CC BY-SA 4.0（Runestone 版本頁面；部分舊版目錄標示 NC，請以使用版本為準）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "免費教科書",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "keisler",
+    "title": "Elementary Calculus: An Infinitesimal Approach",
+    "author": "H. Jerome Keisler",
+    "institution": "University of Wisconsin（作者網站）",
+    "officialUrl": "https://people.math.wisc.edu/~hkeisler/calc.html",
+    "resourceUrl": "https://people.math.wisc.edu/~hkeisler/calc.html",
+    "language": "en",
+    "resourceType": "textbook-free",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m06"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "以無窮小觀點講解微積分，免費線上提供"
+    ],
+    "limitations": [
+      "與一般教科書的 epsilon-delta 取向不同，被部分社群成員認為推薦它具爭議"
+    ],
+    "recommendationReason": "對極限定義感到抽象時的另一種觀點（非主線）。",
+    "communityEvidence": [
+      "c1"
+    ],
+    "license": "作者提供線上免費版本；授權請以作者網站為準",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "免費教科書",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "stitz-zeager",
+    "title": "Precalculus (Stitz & Zeager)",
+    "author": "Carl Stitz, Jeff Zeager",
+    "institution": "Lakeland Community College",
+    "officialUrl": "https://www.stitz-zeager.com/",
+    "resourceUrl": "https://www.stitz-zeager.com/",
+    "language": "en",
+    "resourceType": "textbook-free",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m01",
+      "m02"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": true,
+    "strengths": [
+      "免費先備數學教科書，習題多"
+    ],
+    "limitations": [
+      "純文字教科書"
+    ],
+    "recommendationReason": "補強 Stage 1 先備數學。",
+    "communityEvidence": [
+      "c8"
+    ],
+    "license": "作者網站標示的開放授權（尚未確認版本）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "免費教科書",
+      "英文課程",
+      "練習題庫"
+    ]
+  },
+  {
+    "id": "stewart",
+    "title": "Calculus（Stewart）",
+    "author": "James Stewart 等",
+    "institution": "Cengage",
+    "officialUrl": "https://www.cengage.com/",
+    "resourceUrl": "https://www.cengage.com/",
+    "language": "en",
+    "resourceType": "textbook-commercial",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一年",
+    "pricing": "paid",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "全球最常用的大學微積分教科書之一，例題與習題極多"
+    ],
+    "limitations": [
+      "價格高；社群評論認為嚴謹度不足",
+      "完整解答需另購"
+    ],
+    "recommendationReason": "需要大量標準題型練習且願意購買時。",
+    "communityEvidence": [
+      "c3",
+      "c4"
+    ],
+    "license": "商業著作權；本站不提供任何內容或 PDF",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "商業教科書",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "thomas",
+    "title": "Thomas' Calculus",
+    "author": "George B. Thomas 等",
+    "institution": "Pearson",
+    "officialUrl": "https://www.pearson.com/",
+    "resourceUrl": "https://www.pearson.com/",
+    "language": "en",
+    "resourceType": "textbook-commercial",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m10",
+      "m11",
+      "m12"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一年",
+    "pricing": "paid",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "經典工科微積分教科書，應用題豐富"
+    ],
+    "limitations": [
+      "價格高"
+    ],
+    "recommendationReason": "與 Stewart 定位相近的替代選擇。",
+    "communityEvidence": [],
+    "license": "商業著作權；本站不提供任何內容或 PDF",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "商業教科書",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "spivak",
+    "title": "Calculus（Spivak）",
+    "author": "Michael Spivak",
+    "institution": "Publish or Perish",
+    "officialUrl": "https://www.mathpop.com/",
+    "resourceUrl": "https://www.mathpop.com/",
+    "language": "en",
+    "resourceType": "textbook-commercial",
+    "difficulty": "advanced",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m06",
+      "m08",
+      "m09"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一年以上",
+    "pricing": "paid",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "以證明為核心的嚴謹微積分，社群評價解說精彩、習題優秀"
+    ],
+    "limitations": [
+      "習題困難；建議先具備證明能力"
+    ],
+    "recommendationReason": "想走向數學系／研究所程度的嚴謹理解時。",
+    "communityEvidence": [
+      "c2",
+      "c3"
+    ],
+    "license": "商業著作權",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "商業教科書",
+      "英文課程"
+    ]
+  },
+  {
+    "id": "ntu-chu-calculus",
+    "title": "臺大開放式課程：微積分（朱樺）",
+    "author": "朱樺",
+    "institution": "國立臺灣大學數學系",
+    "officialUrl": "https://ocw.aca.ntu.edu.tw/",
+    "resourceUrl": "https://ocw.aca.ntu.edu.tw/ntu-ocw/ocw/cou_intro/100S111",
+    "language": "zh-Hant",
+    "resourceType": "video-course",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07",
+      "m08",
+      "m09",
+      "m11"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學年",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "中文大學微積分課程，附講義",
+      "有學生於 Dcard 筆記分享中提及使用"
+    ],
+    "limitations": [
+      "影片目前是否仍可觀看尚未確認"
+    ],
+    "recommendationReason": "需要中文、大學程度完整課程時的候選。",
+    "communityEvidence": [
+      "c7"
+    ],
+    "license": "臺大開放式課程授權（多為 CC BY-NC-SA 3.0 台灣；請以課程頁標示為準）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "中文課程",
+      "大學開放式課程"
+    ]
+  },
+  {
+    "id": "ntu-weng-calculus",
+    "title": "臺大開放式課程：微積分（非理工科，翁秉仁）",
+    "author": "翁秉仁",
+    "institution": "國立臺灣大學數學系（均一教育平台轉載）",
+    "officialUrl": "https://ocw.aca.ntu.edu.tw/",
+    "resourceUrl": "https://www.junyiacademy.org/topics/ntu-ocw-103s121",
+    "language": "zh-Hant",
+    "resourceType": "video-course",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m06"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "中文、面向非理工科學生的微積分",
+      "可在均一教育平台觀看"
+    ],
+    "limitations": [
+      "非理工取向，深度較低；講義需至臺大 OCW 下載"
+    ],
+    "recommendationReason": "中文初學者建立整體概念。",
+    "communityEvidence": [],
+    "license": "臺大開放式課程授權（請以課程頁標示為準）",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "verified-search",
+    "categories": [
+      "中文課程",
+      "大學開放式課程"
+    ]
+  },
+  {
+    "id": "nycu-ocw",
+    "title": "國立陽明交通大學開放式課程（微積分）",
+    "author": "陽明交大",
+    "institution": "國立陽明交通大學",
+    "officialUrl": "https://ocw.nycu.edu.tw/",
+    "resourceUrl": "https://ocw.nycu.edu.tw/",
+    "language": "zh-Hant",
+    "resourceType": "video-course",
+    "difficulty": "intermediate",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m05",
+      "m06",
+      "m07"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "一學期",
+    "pricing": "free",
+    "hasExercises": true,
+    "hasSolutions": "partial",
+    "strengths": [
+      "中文大學開放式課程平台，含微積分課程"
+    ],
+    "limitations": [
+      "具體課程頁、授課教師與授權尚未逐一查證"
+    ],
+    "recommendationReason": "中文大學課程的另一來源。",
+    "communityEvidence": [],
+    "license": "請以課程頁標示為準",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "中文課程",
+      "大學開放式課程"
+    ]
+  },
+  {
+    "id": "eddie-woo",
+    "title": "Eddie Woo — Mathematics",
+    "author": "Eddie Woo",
+    "institution": "YouTube",
+    "officialUrl": "https://www.youtube.com/@misterwootube",
+    "resourceUrl": "https://www.youtube.com/@misterwootube",
+    "language": "en",
+    "resourceType": "video-series",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m01",
+      "m02",
+      "m03",
+      "m04"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "依需要查閱",
+    "pricing": "free",
+    "hasExercises": false,
+    "hasSolutions": false,
+    "strengths": [
+      "高中數學教師的課堂錄影，講解生動"
+    ],
+    "limitations": [
+      "以澳洲高中課綱為主，不是大學課程"
+    ],
+    "recommendationReason": "先備數學與入門微分的輕鬆補充。",
+    "communityEvidence": [],
+    "license": "© Eddie Woo",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "英文課程"
+    ]
+  },
+  {
+    "id": "brilliant",
+    "title": "Brilliant — Calculus courses",
+    "author": "Brilliant.org",
+    "institution": "Brilliant",
+    "officialUrl": "https://brilliant.org/",
+    "resourceUrl": "https://brilliant.org/",
+    "language": "en",
+    "resourceType": "platform",
+    "difficulty": "beginner",
+    "relatedModules": [
+      "m03",
+      "m04",
+      "m06"
+    ],
+    "relatedLessons": [],
+    "estimatedStudyTime": "自訂進度",
+    "pricing": "freemium",
+    "hasExercises": true,
+    "hasSolutions": true,
+    "strengths": [
+      "互動式解題學習體驗"
+    ],
+    "limitations": [
+      "多數內容需付費訂閱"
+    ],
+    "recommendationReason": "喜歡互動解題式學習且願意付費時。",
+    "communityEvidence": [],
+    "license": "商業服務條款",
+    "lastVerifiedDate": "2026-12-11",
+    "verificationStatus": "needs-verification",
+    "categories": [
+      "數學動畫",
+      "英文課程"
+    ]
+  }
+]

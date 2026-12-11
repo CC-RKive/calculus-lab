@@ -1,0 +1,134 @@
+[
+  {
+    "id": "c1",
+    "resourceIds": [
+      "keisler"
+    ],
+    "sourceUrl": "https://www.physicsforums.com/insights/self-study-calculus/",
+    "platform": "Physics Forums Insights",
+    "publishedDate": null,
+    "summary": "一篇自學微積分指南把 Keisler 的無窮小取向教科書列為首推；留言中有人認為這個推薦具高度爭議。",
+    "reasons": [
+      "免費",
+      "提供不同於 epsilon-delta 的直覺取向"
+    ],
+    "biasOrLimitations": "單一作者觀點，且留言者明確反對；不代表社群共識。"
+  },
+  {
+    "id": "c2",
+    "resourceIds": [
+      "spivak"
+    ],
+    "sourceUrl": "https://physicsforums.com/threads/a-good-calculus-book.1064953",
+    "platform": "Physics Forums",
+    "publishedDate": null,
+    "summary": "討論串指出對自學者「哪本最好」並無共識；有參與者認為 Spivak 解說精彩、習題優秀，也有人指出習題時常很難。",
+    "reasons": [
+      "解說清楚",
+      "習題品質高"
+    ],
+    "biasOrLimitations": "論壇參與者多具數學／物理背景，可能高估初學者能承受的難度。摘要來自搜尋結果整理，尚未逐篇人工閱讀全文。"
+  },
+  {
+    "id": "c3",
+    "resourceIds": [
+      "stewart",
+      "spivak"
+    ],
+    "sourceUrl": "https://www.lesswrong.com/posts/rMaKrW5wKwRfW9afw/calculus-textbook-recommendation",
+    "platform": "LessWrong",
+    "publishedDate": null,
+    "summary": "將選書分為「不含證明的高中式路線（如 Stewart）」與「含 epsilon-delta 證明的大學式路線（如 Spivak）」。",
+    "reasons": [
+      "依學習目標選擇嚴謹度"
+    ],
+    "biasOrLimitations": "個人部落格文章；二分法簡化了實際教科書差異。"
+  },
+  {
+    "id": "c4",
+    "resourceIds": [
+      "stewart"
+    ],
+    "sourceUrl": "https://www.physicsforums.com/threads/what-are-the-strengths-of-popular-calculus-books-for-self-study.411193/",
+    "platform": "Physics Forums",
+    "publishedDate": null,
+    "summary": "討論常見教科書的優缺點：Stewart 很普及、較容易讀，但有人認為嚴謹度不足；Apostol 呈現順序不尋常、偏向未來的數學家；有人嘗試 Spivak/Apostol 因習題太難而轉回其他書。",
+    "reasons": [
+      "可讀性",
+      "題量"
+    ],
+    "biasOrLimitations": "摘要彙整自同一搜尋中多個 Physics Forums 討論串，個別意見未逐一對應至單一貼文。"
+  },
+  {
+    "id": "c5",
+    "resourceIds": [
+      "prof-leonard"
+    ],
+    "sourceUrl": "https://yahnd.com/theater/r/youtube/UcWsDwg1XwM/",
+    "platform": "Hacker News（第三方彙整頁）",
+    "publishedDate": null,
+    "summary": "Hacker News 討論中有人稱讚 Professor Leonard 講解清楚、節奏慢到不容易跟丟；也有人認為對只想應用微積分的人，可作為 MIT 課程的替代。",
+    "reasons": [
+      "講解清楚",
+      "節奏適合初學者"
+    ],
+    "biasOrLimitations": "經第三方彙整網站取得，非 HN 原始頁面；少數留言不代表普遍共識。"
+  },
+  {
+    "id": "c6",
+    "resourceIds": [
+      "prof-leonard"
+    ],
+    "sourceUrl": "https://www.reddit.com/r/WGU_CompSci/comments/18nb1g0/calculus_help/kedckpc/",
+    "platform": "Reddit r/WGU_CompSci",
+    "publishedDate": "2023-12-21",
+    "summary": "一位使用者表示 Professor Leonard 讓觀念變得簡單直覺，但也提到影片很長。",
+    "reasons": [
+      "直覺易懂"
+    ],
+    "biasOrLimitations": "網址由搜尋到的 Reddit 鏡像頁路徑還原，尚未直接在 reddit.com 確認；單一留言。"
+  },
+  {
+    "id": "c7",
+    "resourceIds": [
+      "ntu-chu-calculus"
+    ],
+    "sourceUrl": "https://www.dcard.tw/f/ntust/p/258539216",
+    "platform": "Dcard",
+    "publishedDate": null,
+    "summary": "一位學生分享工程數學筆記時，致謝臺大朱樺教授的微積分開放式課程作為學習來源之一。",
+    "reasons": [
+      "中文大學課程"
+    ],
+    "biasOrLimitations": "是筆記分享中的致謝，而非專門的推薦文；單一使用者。"
+  },
+  {
+    "id": "c8",
+    "resourceIds": [
+      "stitz-zeager"
+    ],
+    "sourceUrl": "https://douglasrizzo.github.io/blog/2021/06/mathematics-self-study/",
+    "platform": "個人部落格（引用 r/learnmath）",
+    "publishedDate": "2021-06",
+    "summary": "作者表示 r/learnmath 讓他找到免費的代數與先備數學教科書（包括 Stitz & Zeager 的 Precalculus）。",
+    "reasons": [
+      "免費",
+      "適合補先備知識"
+    ],
+    "biasOrLimitations": "二手轉述 Reddit 社群推薦；以機器學習自學為目標的個人經驗。"
+  },
+  {
+    "id": "c9",
+    "resourceIds": [
+      "3b1b-essence"
+    ],
+    "sourceUrl": "https://openlab.citytech.cuny.edu/mat1475-ganguli-fall2022/2022/10/17/3blue1brown-essence-of-calculus/",
+    "platform": "CUNY City Tech 課程網站",
+    "publishedDate": "2022-10-17",
+    "summary": "大學微積分課程的授課教師將 3Blue1Brown 的 Essence of Calculus 指定為學生觀看的影片。",
+    "reasons": [
+      "教師認可其教學價值"
+    ],
+    "biasOrLimitations": "這是教師的課程指定，屬教育者使用證據，不是學習者社群評價。"
+  }
+]

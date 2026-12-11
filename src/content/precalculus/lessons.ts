@@ -1,0 +1,238 @@
+import type { Lesson } from '../../types/content'
+
+const r = String.raw
+
+export const precalcLessons: Lesson[] = [
+  {
+    id: 'm01-functions', moduleId: 'm01', order: 1,
+    title: '函數、定義域與值域', titleEn: 'Functions, Domain & Range', minutes: 18,
+    objectives: ['說出函數的定義：每個輸入恰好對應一個輸出', '找出常見函數的定義域與值域', '從圖形判斷一條曲線是否為函數'],
+    why: r`導航 App 根據「出發時間」預估「抵達時間」，股價圖把「時間」對應到「價格」，神經網路把「圖片」對應到「標籤」。微積分研究的是「輸出如何隨輸入改變」——在談改變之前，必須先精確地說清楚什麼是「對應」。這就是函數。`,
+    intuition: [
+      r`把函數想成一台機器：放進一個數 $x$，機器依固定規則吐出 **唯一** 一個數 $f(x)$。同一個輸入不能有時吐 3、有時吐 5。`,
+      r`**定義域 (Domain)** 是機器「願意接受」的輸入。$f(x)=\sqrt{x}$ 在實數中不接受負數；$g(x)=\frac{1}{x-2}$ 不接受 $x=2$（分母為零）。`,
+      r`**值域 (Range)** 是機器「實際吐得出來」的所有輸出。$x^2$ 永遠不會是負數，所以 $f(x)=x^2$ 的值域是 $[0,\infty)$。`,
+      r`在圖形上，「每個 $x$ 恰有一個 $y$」等價於 **垂直線檢驗**：任何一條垂直線與圖形最多交於一點。`,
+    ],
+    predict: {
+      question: r`在函數探索器中畫出 $y=\frac{1}{x-2}$。你預測在 $x=2$ 附近圖形會長什麼樣子？`,
+      options: ['平滑地穿過 x = 2', '在 x = 2 斷開，兩側分別往上、往下無限延伸', '在 x = 2 有一個實心點'],
+      answer: 1,
+      reveal: r`$x$ 越靠近 2，分母越接近 0，函數值的絕對值越來越大；$x=2$ 不在定義域內，圖形在這裡斷開，形成 **垂直漸近線**。`,
+    },
+    lab: { id: 'function-explorer', preset: { fn: '1/(x-2)' }, caption: '試著改成 sqrt(x)、x^2、1/(x^2+1)，觀察定義域與值域。' },
+    definition: {
+      statement: r`設 $D$ 為實數的子集合。若對每一個 $x\in D$，都恰好對應唯一一個實數 $f(x)$，則稱 $f$ 為定義在 $D$ 上的函數。$D$ 稱為 **定義域**，所有輸出 $\{f(x): x\in D\}$ 稱為 **值域**。`,
+      math: [r`f: D \to \mathbb{R},\quad x \mapsto f(x)`, r`\operatorname{Range}(f)=\{\,f(x)\mid x\in D\,\}`],
+      conditions: ['若題目未指定定義域，慣例取「使式子有意義的所有實數」（自然定義域）。', '常見限制：分母 ≠ 0；偶次根號內 ≥ 0；對數的真數 > 0。'],
+      exceptions: ['圓 x² + y² = 1 不是 y 對 x 的函數（一個 x 對應兩個 y）。'],
+    },
+    examples: [
+      {
+        level: '基礎', problem: r`求 $f(x)=\sqrt{x-3}$ 的定義域與值域。`,
+        strategy: '偶次根號內必須 ≥ 0；根號的輸出必定 ≥ 0。',
+        steps: [r`根號內需 $x-3\ge 0$，即 $x\ge 3$。`, r`當 $x=3$ 時 $f(3)=0$；$x$ 增大時 $\sqrt{x-3}$ 可以任意大。`],
+        answer: r`定義域 $[3,\infty)$，值域 $[0,\infty)$`,
+        check: r`代入 $x=7$：$\sqrt{4}=2\ge0$ ✓；代入 $x=2$：$\sqrt{-1}$ 不是實數，確實不在定義域 ✓`,
+        mistakes: ['把值域也寫成 [3, ∞)：值域是輸出，不是輸入。'],
+      },
+      {
+        level: '標準', problem: r`求 $g(x)=\dfrac{x+1}{x^2-4}$ 的定義域。`,
+        strategy: '找出使分母為零的 x 並排除。',
+        steps: [r`$x^2-4=(x-2)(x+2)=0 \Rightarrow x=\pm 2$。`, r`排除這兩點。`],
+        answer: r`$\{x\in\mathbb{R}\mid x\ne 2,\ x\ne -2\}$，即 $(-\infty,-2)\cup(-2,2)\cup(2,\infty)$`,
+        check: r`在函數探索器輸入 (x+1)/(x^2-4)，可看到 $x=\pm2$ 兩條垂直漸近線。`,
+        mistakes: ['只排除 x = 2，漏掉 x = −2。', '誤以為分子為零（x = −1）也要排除。分子為零只代表函數值為 0。'],
+      },
+      {
+        level: '進階', problem: r`求 $h(x)=\ln(4-x^2)$ 的定義域與值域。`,
+        strategy: '對數的真數必須 > 0；再分析真數的範圍。',
+        steps: [r`$4-x^2>0 \iff x^2<4 \iff -2<x<2$。`, r`在 $(-2,2)$ 上，$4-x^2$ 的範圍是 $(0,4]$（$x=0$ 時最大為 4）。`, r`$\ln$ 是遞增函數，所以 $h$ 的值域為 $(-\infty,\ln 4]$。`],
+        answer: r`定義域 $(-2,2)$，值域 $(-\infty,\ln 4]$`,
+        check: r`$x\to 2^-$ 時 $4-x^2\to0^+$，$\ln\to-\infty$ ✓；最大值 $h(0)=\ln4\approx1.386$ ✓`,
+        mistakes: ['寫成 4 − x² ≥ 0：ln 0 沒有定義，必須嚴格大於 0。'],
+      },
+    ],
+    misconceptions: [
+      { myth: '函數一定要寫成公式。', truth: '函數只要求「每個輸入對應唯一輸出」，可以是表格、圖形或程式。' },
+      { myth: '分子為零的點要從定義域排除。', truth: '只有分母為零才要排除；分子為零代表函數值為 0。' },
+      { myth: '一個 y 對應多個 x 就不是函數。', truth: '多對一沒問題（例如 x² 中 2 與 −2 都對應 4）；一對多才不是函數。' },
+    ],
+    further: [
+      { resourceId: 'desmos', purpose: 'intuition', note: '自行輸入各種函數觀察定義域。' },
+      { resourceId: 'stitz-zeager', purpose: 'complete', note: '第 1 章：Relations and Functions。' },
+      { resourceId: 'khan-calculus', purpose: 'practice', note: '搜尋 "domain and range" 練習單元。' },
+    ],
+  },
+  {
+    id: 'm01-transformations', moduleId: 'm01', order: 2,
+    title: '圖形變換、合成與反函數', titleEn: 'Transformations, Composition & Inverses', minutes: 22,
+    objectives: ['預測 f(x−h)+k、a·f(x)、f(bx) 的圖形', '計算合成函數 (f∘g)(x) 與其定義域', '求一對一函數的反函數'],
+    why: r`鏈鎖律（微分最重要的法則之一）處理的就是合成函數；而 $\ln$ 是 $e^x$ 的反函數。這堂課是之後學微分的工具箱：看懂「函數裡面套函數」與「把函數倒過來」。`,
+    intuition: [
+      r`**平移**：$f(x-h)$ 把圖形往 **右** 移 $h$（不是左！因為現在要 $x$ 多 $h$ 才能得到原來的輸出）；$f(x)+k$ 往上移 $k$。`,
+      r`**伸縮**：$a\,f(x)$ 垂直拉伸 $a$ 倍；$f(bx)$ 水平壓縮為 $\frac1b$ 倍。$-f(x)$ 對 $x$ 軸鏡射，$f(-x)$ 對 $y$ 軸鏡射。`,
+      r`**合成** $(f\circ g)(x)=f(g(x))$：先做 $g$、再把結果餵給 $f$，像工廠的兩條生產線串接。`,
+      r`**反函數** $f^{-1}$ 把輸出還原成輸入：$f^{-1}(f(x))=x$。圖形上，$f$ 與 $f^{-1}$ 對直線 $y=x$ 對稱。`,
+    ],
+    predict: {
+      question: r`$y=(x-3)^2$ 相對於 $y=x^2$ 會往哪個方向移動？`,
+      options: ['往左 3 單位', '往右 3 單位', '往上 3 單位'],
+      answer: 1,
+      reveal: r`頂點從 $x=0$ 移到 $x=3$：要讓 $(x-3)^2=0$ 需要 $x=3$。「減 $h$ 往右移」常讓人直覺錯誤，用頂點位置檢查最可靠。`,
+    },
+    lab: { id: 'function-explorer', preset: { fn: 'a*(x-h)^2+k' }, caption: '拖動 a、h、k 滑桿，驗證平移與伸縮規則。' },
+    definition: {
+      statement: r`合成函數 $(f\circ g)(x)=f(g(x))$，定義域為 $\{x\in\operatorname{Dom}(g)\mid g(x)\in\operatorname{Dom}(f)\}$。若 $f$ 為一對一函數，則存在唯一的反函數 $f^{-1}$ 滿足 $f^{-1}(f(x))=x$ 且 $f(f^{-1}(y))=y$。`,
+      math: [r`(f\circ g)(x) = f\big(g(x)\big)`, r`y=f(x) \iff x=f^{-1}(y)`],
+      conditions: ['只有一對一（通過水平線檢驗）的函數才有反函數；必要時需限制定義域。'],
+      exceptions: [r`$f^{-1}(x)$ 不是 $\frac{1}{f(x)}$。`],
+    },
+    examples: [
+      {
+        level: '基礎', problem: r`設 $f(x)=x^2$、$g(x)=x+1$，求 $(f\circ g)(x)$ 與 $(g\circ f)(x)$。`,
+        strategy: '由內而外代入。',
+        steps: [r`$(f\circ g)(x)=f(x+1)=(x+1)^2$。`, r`$(g\circ f)(x)=g(x^2)=x^2+1$。`],
+        answer: r`$(x+1)^2$ 與 $x^2+1$，兩者不同`,
+        check: r`代 $x=1$：$f(g(1))=f(2)=4$，$(1+1)^2=4$ ✓；$g(f(1))=g(1)=2$ ✓`,
+        mistakes: ['以為合成可交換：一般而言 f∘g ≠ g∘f。'],
+      },
+      {
+        level: '標準', problem: r`求 $f(x)=\dfrac{2x-1}{3}$ 的反函數。`,
+        strategy: '令 y = f(x)，解出 x，再交換變數名稱。',
+        steps: [r`$y=\frac{2x-1}{3} \Rightarrow 3y=2x-1 \Rightarrow x=\frac{3y+1}{2}$。`, r`交換變數：$f^{-1}(x)=\frac{3x+1}{2}$。`],
+        answer: r`$f^{-1}(x)=\dfrac{3x+1}{2}$`,
+        check: r`$f^{-1}(f(2))=f^{-1}(1)=\frac{3+1}{2}=2$ ✓`,
+        mistakes: ['寫成 3/(2x−1)：這是倒數，不是反函數。'],
+      },
+      {
+        level: '進階', problem: r`設 $f(x)=\sqrt{x}$、$g(x)=4-x^2$，求 $(f\circ g)(x)$ 及其定義域。`,
+        strategy: '先寫出合成式，再要求內層輸出落在外層定義域。',
+        steps: [r`$(f\circ g)(x)=\sqrt{4-x^2}$。`, r`需要 $4-x^2\ge0$，即 $-2\le x\le2$。`],
+        answer: r`$\sqrt{4-x^2}$，定義域 $[-2,2]$`,
+        check: '圖形是半徑 2 的上半圓 ✓',
+        mistakes: ['只看 g 的定義域（全體實數）而忘記檢查 g(x) 是否落在 f 的定義域。'],
+      },
+    ],
+    misconceptions: [
+      { myth: 'f(x − 3) 往左移 3。', truth: '往右移 3。用「頂點或特殊點移到哪裡」驗證。' },
+      { myth: 'f⁻¹(x) = 1/f(x)。', truth: '上標 −1 表示反函數，倒數應寫成 (f(x))⁻¹ 或 1/f(x)。' },
+      { myth: 'f∘g 與 g∘f 相同。', truth: '合成一般不可交換。' },
+    ],
+    further: [
+      { resourceId: 'desmos', purpose: 'intuition', note: '用滑桿製作 a·f(b(x−h))+k。' },
+      { resourceId: 'pauls-notes', purpose: 'complete', note: 'Algebra → Transformations、Inverse Functions。' },
+      { resourceId: 'khan-calculus', purpose: 'practice', note: '搜尋 "composite functions"。' },
+    ],
+  },
+  {
+    id: 'm02-trig', moduleId: 'm02', order: 1,
+    title: '弧度、單位圓與三角函數', titleEn: 'Radians, the Unit Circle & Trig Functions', minutes: 22,
+    objectives: ['在角度與弧度之間轉換', '用單位圓定義 sin、cos、tan', '記住特殊角的三角函數值並理解其幾何來源'],
+    why: r`聲音、交流電、季節溫度、心跳——所有「週期」現象都用三角函數描述。微積分中 $\frac{d}{dx}\sin x=\cos x$ 這個漂亮的結果 **只在弧度制下成立**，所以必須先熟悉弧度。`,
+    intuition: [
+      r`**弧度** 用「弧長 ÷ 半徑」量角度。在單位圓（半徑 1）上，角度的弧度值就等於它所對的弧長。繞一圈弧長 $2\pi$，所以 $360^\circ=2\pi$。`,
+      r`在單位圓上，從正 $x$ 軸逆時針轉 $\theta$ 到達點 $P$。$P$ 的座標就是 $(\cos\theta,\ \sin\theta)$。`,
+      r`$\tan\theta=\frac{\sin\theta}{\cos\theta}$ 是 $OP$ 這條線的斜率，當 $\cos\theta=0$（$\theta=\frac{\pi}{2}$）時沒有定義。`,
+      r`因為 $P$ 在單位圓上，立刻得到 $\sin^2\theta+\cos^2\theta=1$（畢氏定理）。`,
+    ],
+    predict: {
+      question: r`點 $P$ 從 $\theta=0$ 繞單位圓一圈時，$\sin\theta$ 的值如何變化？`,
+      options: ['一直增加', '0 → 1 → 0 → −1 → 0', '1 → 0 → −1 → 0 → 1'],
+      answer: 1,
+      reveal: r`$\sin\theta$ 是 $P$ 的高度：從 0 開始，到頂端（$\frac{\pi}{2}$）為 1，回到 0（$\pi$），底端（$\frac{3\pi}{2}$）為 −1，回到 0。第三個選項是 $\cos\theta$。`,
+    },
+    lab: { id: 'function-explorer', preset: { fn: 'a*sin(b*x)' }, caption: '調整振幅 a 與 b（週期為 2π/b）。' },
+    definition: {
+      statement: r`設單位圓上由正 $x$ 軸逆時針旋轉 $\theta$（弧度）所得的點為 $(x,y)$，定義 $\cos\theta=x$、$\sin\theta=y$、$\tan\theta=\frac{y}{x}\ (x\ne0)$。`,
+      math: [r`180^\circ = \pi\ \text{rad}`, r`\sin^2\theta+\cos^2\theta=1`, r`\sin(\theta+2\pi)=\sin\theta,\quad \cos(\theta+2\pi)=\cos\theta`],
+      conditions: ['微積分中的三角函數一律使用弧度。'],
+      exceptions: [r`$\tan\theta$ 在 $\theta=\frac{\pi}{2}+k\pi$ 無定義（垂直漸近線）。`],
+    },
+    examples: [
+      {
+        level: '基礎', problem: r`將 $135^\circ$ 化為弧度，並將 $\frac{5\pi}{6}$ 化為角度。`,
+        strategy: '乘以 π/180 或 180/π。',
+        steps: [r`$135\cdot\frac{\pi}{180}=\frac{3\pi}{4}$。`, r`$\frac{5\pi}{6}\cdot\frac{180}{\pi}=150^\circ$。`],
+        answer: r`$\frac{3\pi}{4}$；$150^\circ$`, check: r`$\frac{3\pi}{4}\approx2.356$，而 $135/57.30\approx2.356$ ✓`,
+        mistakes: ['乘反了轉換因子。'],
+      },
+      {
+        level: '標準', problem: r`求 $\sin\frac{2\pi}{3}$、$\cos\frac{2\pi}{3}$、$\tan\frac{2\pi}{3}$。`,
+        strategy: '找參考角 π/3，再依象限決定正負號。',
+        steps: [r`$\frac{2\pi}{3}$ 在第二象限，參考角 $\pi-\frac{2\pi}{3}=\frac{\pi}{3}$。`, r`第二象限：$\sin>0$、$\cos<0$。`, r`$\sin\frac{2\pi}{3}=\frac{\sqrt3}{2}$，$\cos\frac{2\pi}{3}=-\frac12$，$\tan=\frac{\sqrt3/2}{-1/2}=-\sqrt3$。`],
+        answer: r`$\frac{\sqrt3}{2},\ -\frac12,\ -\sqrt3$`, check: r`$\left(\frac{\sqrt3}{2}\right)^2+\left(-\frac12\right)^2=\frac34+\frac14=1$ ✓`,
+        mistakes: ['忘記第二象限 cos 為負。'],
+      },
+      {
+        level: '進階', problem: r`若 $\sin\theta=\frac35$ 且 $\frac{\pi}{2}<\theta<\pi$，求 $\cos\theta$ 與 $\tan\theta$。`,
+        strategy: '用 sin² + cos² = 1，再依象限選正負號。',
+        steps: [r`$\cos^2\theta=1-\frac{9}{25}=\frac{16}{25}$，$\cos\theta=\pm\frac45$。`, r`第二象限 $\cos\theta<0$，所以 $\cos\theta=-\frac45$。`, r`$\tan\theta=\frac{3/5}{-4/5}=-\frac34$。`],
+        answer: r`$\cos\theta=-\frac45$，$\tan\theta=-\frac34$`, check: r`$\frac{9}{25}+\frac{16}{25}=1$ ✓`,
+        mistakes: ['開根號後只取正號。'],
+      },
+    ],
+    misconceptions: [
+      { myth: 'sin x 的 x 用角度或弧度都一樣。', truth: '數值完全不同：sin(30) 中的 30 是 30 弧度。微積分公式只在弧度下成立。' },
+      { myth: 'sin²x 表示 sin(sin x)。', truth: 'sin²x 表示 (sin x)²。' },
+      { myth: 'sin⁻¹x = 1/sin x。', truth: 'sin⁻¹x 是 arcsin x（反函數）；1/sin x 是 csc x。' },
+    ],
+    further: [
+      { resourceId: 'desmos', purpose: 'intuition', note: '畫出 (cos t, sin t) 的參數圖觀察單位圓。' },
+      { resourceId: 'stitz-zeager', purpose: 'complete', note: 'Foundations of Trigonometry 章節。' },
+      { resourceId: 'khan-calculus', purpose: 'practice', note: '搜尋 "unit circle"。' },
+    ],
+  },
+  {
+    id: 'm02-explog', moduleId: 'm02', order: 2,
+    title: '指數、對數與自然常數 e', titleEn: 'Exponentials, Logarithms & e', minutes: 22,
+    objectives: ['運用指數律與對數律化簡', '理解 ln 是 eˣ 的反函數', '用指數模型描述成長與衰減'],
+    why: r`病毒傳播、複利、放射性衰變、神經網路中的 sigmoid 與 softmax，背後都是指數函數。而 $e^x$ 是唯一「導數等於自己」的函數（之後會證明），這讓它成為微積分的核心角色。`,
+    intuition: [
+      r`**指數成長**：每單位時間乘上固定倍數。$2^x$ 每增加 1 就翻倍——與「每次加固定量」的線性成長截然不同。`,
+      r`**對數** 回答「要乘幾次？」：$\log_2 8=3$ 因為 $2^3=8$。所以 $\log_b$ 是 $b^x$ 的反函數。`,
+      r`**e 的由來**：年利率 100% 若每年複利 $n$ 次，一年後本利和為 $\left(1+\frac1n\right)^n$。$n\to\infty$ 時這個值逼近 $e\approx2.71828$。`,
+      r`$\ln x=\log_e x$。$e^{\ln x}=x\ (x>0)$ 且 $\ln(e^x)=x$。`,
+    ],
+    predict: {
+      question: r`$\left(1+\frac1n\right)^n$ 在 $n$ 越來越大時會怎樣？`,
+      options: ['趨近 1（因為 1/n → 0）', '無限變大（因為指數 n → ∞）', '趨近一個介於 2 與 3 之間的常數'],
+      answer: 2,
+      reveal: r`兩股力量互相拉扯：底數趨近 1、指數趨近 ∞。結果逼近 $e\approx2.71828$。$n=1$：2；$n=10$：2.594；$n=1000$：2.717。這種「$1^\infty$ 型」是之後極限課程的重點。`,
+    },
+    lab: { id: 'function-explorer', preset: { fn: 'a*exp(b*x)' }, caption: 'b > 0 為成長、b < 0 為衰減；同時輸入 ln(x) 比較反函數。' },
+    definition: {
+      statement: r`對 $b>0,\ b\ne1$，$\log_b x=y \iff b^y=x$（$x>0$）。自然對數 $\ln x=\log_e x$，其中 $e=\lim_{n\to\infty}\left(1+\frac1n\right)^n$。`,
+      math: [r`b^{m}b^{n}=b^{m+n},\quad (b^m)^n=b^{mn}`, r`\ln(xy)=\ln x+\ln y,\quad \ln\frac{x}{y}=\ln x-\ln y,\quad \ln x^p=p\ln x`, r`\log_b x=\frac{\ln x}{\ln b}`],
+      conditions: [r`對數律需 $x,y>0$。`],
+      exceptions: [r`$\ln(x+y)\ne\ln x+\ln y$。`],
+    },
+    examples: [
+      {
+        level: '基礎', problem: r`化簡 $\ln(e^3)+\ln 1+e^{\ln 5}$。`, strategy: 'ln 與 e^x 互為反函數；ln 1 = 0。',
+        steps: [r`$\ln(e^3)=3$，$\ln1=0$，$e^{\ln5}=5$。`], answer: '8', check: '數值計算：3 + 0 + 5 = 8 ✓', mistakes: ['以為 ln 1 = 1。'],
+      },
+      {
+        level: '標準', problem: r`解方程式 $3e^{2x}=12$。`, strategy: '先孤立指數項，再取 ln。',
+        steps: [r`$e^{2x}=4$。`, r`兩邊取 ln：$2x=\ln4$。`, r`$x=\frac{\ln4}{2}=\ln2$。`],
+        answer: r`$x=\ln 2\approx0.693$`, check: r`$3e^{2\ln2}=3\cdot4=12$ ✓`, mistakes: ['直接對 3e^{2x} 取 ln 時寫成 3·2x。'],
+      },
+      {
+        level: '進階', problem: r`某藥物在體內每小時減少 20%。初始劑量 100 mg，多久後剩 50 mg？`, strategy: '建立模型 A(t)=100·0.8^t，再解方程式。',
+        steps: [r`$100\cdot0.8^t=50 \Rightarrow 0.8^t=0.5$。`, r`$t\ln0.8=\ln0.5 \Rightarrow t=\frac{\ln0.5}{\ln0.8}$。`, r`$t\approx\frac{-0.6931}{-0.2231}\approx3.106$ 小時。`],
+        answer: '約 3.11 小時（半衰期）', check: r`$0.8^{3.106}\approx e^{-0.693}\approx0.5$ ✓`,
+        mistakes: ['寫成 100 − 20t（線性模型）：每小時減少的是「20%」而非固定 20 mg。'],
+      },
+    ],
+    misconceptions: [
+      { myth: 'ln(a + b) = ln a + ln b。', truth: 'ln(ab) = ln a + ln b；和的對數沒有簡單公式。' },
+      { myth: '負數也可以取對數。', truth: '實數範圍內 ln x 只對 x > 0 有定義。' },
+      { myth: '指數成長只是「很快的線性成長」。', truth: '指數成長終究會超過任何多項式成長。' },
+    ],
+    further: [
+      { resourceId: '3b1b-essence', purpose: 'intuition', note: '「What\'s so special about Euler\'s number e?」一集。' },
+      { resourceId: 'pauls-notes', purpose: 'complete', note: 'Algebra → Exponential and Logarithm Functions。' },
+      { resourceId: 'khan-calculus', purpose: 'practice', note: '搜尋 "logarithm properties"。' },
+    ],
+  },
+]
