@@ -1,0 +1,94 @@
+@import 'tailwindcss';
+@import 'katex/dist/katex.min.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, monospace;
+  --color-ink-50: #f5f6fb;
+  --color-ink-100: #eceef8;
+  --color-ink-200: #d8dcef;
+  --color-ink-700: #2a2f55;
+  --color-ink-800: #1a1e3d;
+  --color-ink-900: #10132b;
+  --color-ink-950: #0a0c1f;
+}
+
+:root {
+  --bg: #f7f8fc;
+  --surface: #ffffff;
+  --surface-2: #f0f2fa;
+  --border: #dfe2f0;
+  --text: #171a33;
+  --muted: #5b6083;
+  --accent: #4f46e5;
+  --accent-2: #7c3aed;
+  --cyan: #0891b2;
+  /* 圖形色彩：同時以線型區分，不只依賴顏色 */
+  --plot-1: #4f46e5;
+  --plot-2: #db2777;
+  --plot-3: #0891b2;
+  --plot-4: #d97706;
+  --plot-grid: #e6e8f3;
+  --plot-axis: #8a8fb0;
+  color-scheme: light;
+}
+.dark {
+  --bg: #0b0d1e;
+  --surface: #12152b;
+  --surface-2: #191d38;
+  --border: #272c50;
+  --text: #e7e9f7;
+  --muted: #9aa0c7;
+  --accent: #818cf8;
+  --accent-2: #a78bfa;
+  --cyan: #22d3ee;
+  --plot-1: #818cf8;
+  --plot-2: #f472b6;
+  --plot-3: #22d3ee;
+  --plot-4: #fbbf24;
+  --plot-grid: #1f2443;
+  --plot-axis: #5d6390;
+  color-scheme: dark;
+}
+
+html { background: var(--bg); color: var(--text); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; line-height: 1.65; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; }
+.muted { color: var(--muted); }
+.surface-2 { background: var(--surface-2); }
+.border-theme { border-color: var(--border); }
+.text-accent { color: var(--accent); }
+.bg-accent { background: var(--accent); }
+
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: .7rem; padding: .5rem 1rem; font-weight: 600; font-size: .9rem; transition: background .15s, transform .05s, border-color .15s; cursor: pointer; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: white; }
+.btn-primary:hover:not(:disabled) { filter: brightness(1.08); }
+.btn-ghost { border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.btn-ghost:hover:not(:disabled) { border-color: var(--accent); }
+.chip { display: inline-flex; align-items: center; gap: .25rem; border-radius: 999px; padding: .1rem .6rem; font-size: .75rem; font-weight: 600; border: 1px solid var(--border); background: var(--surface-2); color: var(--muted); }
+
+.input { width: 100%; border-radius: .6rem; border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: .5rem .75rem; font-family: var(--font-mono); font-size: .95rem; }
+.input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+select.input { font-family: var(--font-sans); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+input[type='range'] { accent-color: var(--accent); width: 100%; }
+
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .25rem 0; }
+.math-scroll { overflow-x: auto; max-width: 100%; }
+
+.prose-lesson p { margin: .6rem 0; }
+.prose-lesson strong { color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+@keyframes draw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+.hero-curve { stroke-dasharray: 1000; animation: draw 2.4s ease-out forwards; }
