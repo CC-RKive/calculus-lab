@@ -1,12 +1,14 @@
 # DEPLOYMENT
 
 ## 目前狀態（2026-12-11）
-- ✅ 本機建置與測試通過；本機 git repository 已初始化並 commit
-- ❌ 尚未建立 GitHub Repository、尚未推送、**網站尚未上線**
-- 原因：本機未安裝 GitHub CLI（gh）
-- 使用者決定（2026-12-11）：CC-RKive 為 Free 方案，private repo 無法使用 Pages，因此改為 **Public** 並上線
+- ✅ Repository：https://github.com/CC-RKive/calculus-lab（Public）
+- ✅ 網站已上線並驗證：https://cc-rkive.github.io/calculus-lab/
+- 首次部署 workflow run 48807141237：test-and-build ✅、deploy ✅
+- 線上驗證（Chrome）：首頁、課程頁（KaTeX）、微分實驗室互動圖形、深層連結皆正常，無 console error
+- 使用者決定：CC-RKive 為 Free 方案，private repo 無法使用 Pages，因此改為 **Public**
+- 授權：尚未選定
 
-## 預計位置
+## 位置
 - Repository：https://github.com/CC-RKive/calculus-lab
 - 網站：https://cc-rkive.github.io/calculus-lab/
 

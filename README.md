@@ -7,8 +7,8 @@ Calculus Lab 是一個可以部署在 GitHub Pages 的互動式微積分自學�
 
 > 學習理念：Intuition before memorization · Visualization before abstraction · Understanding before calculation · Practice before mastery · Application before forgetting.
 
-- GitHub Repository（預計）：`https://github.com/CC-RKive/calculus-lab`
-- 網站網址（預計）：`https://cc-rkive.github.io/calculus-lab/`
+- GitHub Repository：`https://github.com/CC-RKive/calculus-lab`
+- 網站網址：`https://cc-rkive.github.io/calculus-lab/`
 
 > ⚠️ 上述網址在 Repository 建立並部署成功前尚不可用。目前狀態請見 [DEPLOYMENT.md](DEPLOYMENT.md)。
 

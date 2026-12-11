@@ -2,7 +2,7 @@
 
 格式參考 Keep a Changelog；版本採語意化版本。
 
-## [0.1.0] - 2026-12-11（本機，尚未部署）
+## [0.1.0] - 2026-12-11（已部署至 GitHub Pages）
 ### Added
 - Phase 0：環境檢查、教材與社群研究（RESEARCH.md、resources / community / course-mapping JSON）、12 模組課程地圖
 - 專案架構：React 19 + TypeScript + Vite 8 + Tailwind 4 + HashRouter，GitHub Pages base `/calculus-lab/`

@@ -31,8 +31,10 @@
 ## 手動瀏覽器檢查（preview build）
 首頁、課程頁 KaTeX、嵌入實驗室、錯誤答案顯示反例、極限實驗室跳躍不連續、手機版、淺色模式資源頁：均正常。
 
+## 線上部署驗證（2026-12-11）
+GitHub Actions 全部步驟通過（含 CI 上的 Playwright）；線上首頁、課程頁、微分實驗室、深層連結正常，無 console error。
+
 ## 尚未測試
 - Safari、Firefox（僅測 Chrome/Chromium）
-- 線上 GitHub Pages 部署（尚未推送）
 - 螢幕閱讀器實測、完整無障礙稽核
 - 實體行動裝置
