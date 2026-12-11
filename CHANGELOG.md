@@ -2,6 +2,10 @@
 
 格式參考 Keep a Changelog；版本採語意化版本。
 
+## [Unreleased]
+### Added
+- 授權：程式碼 MIT（LICENSE）、教材內容 CC BY-NC-SA 4.0（LICENSE-CONTENT.md）；About 頁顯示授權說明
+
 ## [0.1.0] - 2026-12-11（已部署至 GitHub Pages）
 ### Added
 - Phase 0：環境檢查、教材與社群研究（RESEARCH.md、resources / community / course-mapping JSON）、12 模組課程地圖

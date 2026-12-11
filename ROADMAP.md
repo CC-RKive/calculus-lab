@@ -11,7 +11,7 @@
 
 ## Phase 1 剩餘
 - [x] 建立 GitHub Repository（Public）、推送、啟用 Pages、驗證線上網站
-- [ ] 選定程式碼與教材授權
+- [x] 選定授權：程式碼 MIT、教材 CC BY-NC-SA 4.0
 
 ## Phase 2：完整單變數微積分
 - [ ] M01 補完：方程式／不等式／因式分解、有理函數

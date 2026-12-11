@@ -6,7 +6,7 @@
 - 首次部署 workflow run 48807141237：test-and-build ✅、deploy ✅
 - 線上驗證（Chrome）：首頁、課程頁（KaTeX）、微分實驗室互動圖形、深層連結皆正常，無 console error
 - 使用者決定：CC-RKive 為 Free 方案，private repo 無法使用 Pages，因此改為 **Public**
-- 授權：尚未選定
+- 授權：程式碼 MIT、教材 CC BY-NC-SA 4.0
 
 ## 位置
 - Repository：https://github.com/CC-RKive/calculus-lab

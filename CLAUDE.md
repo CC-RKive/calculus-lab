@@ -63,7 +63,7 @@ Conventional commits：feat / fix / docs / content / test / refactor / chore / c
 1. 數學正確性優先於題數。2. 不捏造研究、評論、網址、進度。3. 學習紀錄只存在使用者瀏覽器。4. 核心功能必須在純靜態環境運作。5. 熟練度依實際作答，不因開啟頁面而增加。
 
 ## 目前狀態（2026-12-11）
-Phase 0 完成；Phase 1 MVP 完成（本機）：10 堂課、76 題、3 個實驗室、錯題本、SRS、儀表板、資源庫、診斷、設定。已推送並部署至 GitHub Pages（2026-12-11 驗證）。授權尚未選定。
+Phase 0 完成；Phase 1 MVP 完成（本機）：10 堂課、76 題、3 個實驗室、錯題本、SRS、儀表板、資源庫、診斷、設定。已推送並部署至 GitHub Pages（2026-12-11 驗證）。授權：程式碼 MIT、教材 CC BY-NC-SA 4.0（範圍見 LICENSE-CONTENT.md）。
 
 ## 下一步（Phase 2）
 見 ROADMAP.md：Module 05–07 課程、最佳化／黎曼和／FTC 實驗室、公式百科、題庫擴充至 250 題、Python Notebook、單位圓實驗室。新增內容後務必執行 `npm run check` 並更新 CONTENT_STATUS.md、TEST_REPORT.md、CHANGELOG.md。

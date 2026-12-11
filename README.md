@@ -165,8 +165,10 @@ calculus-lab/
 
 ## 相關文件
 
-[CLAUDE.md](CLAUDE.md) · [RESEARCH.md](RESEARCH.md) · [ROADMAP.md](ROADMAP.md) · [CONTENT_STATUS.md](CONTENT_STATUS.md) · [TEST_REPORT.md](TEST_REPORT.md) · [DEPLOYMENT.md](DEPLOYMENT.md) · [SECURITY.md](SECURITY.md) · [ATTRIBUTIONS.md](ATTRIBUTIONS.md) · [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) · [CHANGELOG.md](CHANGELOG.md)
+[CLAUDE.md](CLAUDE.md) · [RESEARCH.md](RESEARCH.md) · [ROADMAP.md](ROADMAP.md) · [CONTENT_STATUS.md](CONTENT_STATUS.md) · [TEST_REPORT.md](TEST_REPORT.md) · [DEPLOYMENT.md](DEPLOYMENT.md) · [SECURITY.md](SECURITY.md) · [ATTRIBUTIONS.md](ATTRIBUTIONS.md) · [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) · [LICENSE](LICENSE) · [LICENSE-CONTENT.md](LICENSE-CONTENT.md) · [CHANGELOG.md](CHANGELOG.md)
 
 ## 授權
 
-**尚未選定。** 程式碼與教材內容的正式授權需要專案擁有者確認（建議選項見 [ATTRIBUTIONS.md](ATTRIBUTIONS.md)）。在選定前，著作權保留。
+- **程式碼**：[MIT](LICENSE)
+- **教材內容**（`src/content/`、`src/data/questions/`、`src/data/formulas/`、`src/data/resources/` 中的文字）：[CC BY-NC-SA 4.0](LICENSE-CONTENT.md)——可分享與改作，須姓名標示、非商業使用、相同方式分享。
+- 第三方套件依其各自授權，見 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)；外部教材只提供連結，授權依原站。

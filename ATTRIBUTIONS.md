@@ -8,8 +8,6 @@
 ## 程式與字型
 第三方套件授權見 THIRD_PARTY_LICENSES.md。KaTeX 字型隨 katex 套件以 MIT 授權發佈。圖示來自 lucide-react（ISC）。
 
-## 本專案授權
-**尚未選定。** 建議選項（待使用者確認）：
-- 程式碼：MIT
-- 教材內容：CC BY-NC-SA 4.0（允許非商業再利用並要求相同方式分享）或 CC BY 4.0
-在確認前，預設保留所有權利（All rights reserved）。
+## 本專案授權（2026-12-11 選定）
+- 程式碼：MIT，見 [LICENSE](LICENSE)
+- 教材內容：CC BY-NC-SA 4.0，適用範圍見 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)

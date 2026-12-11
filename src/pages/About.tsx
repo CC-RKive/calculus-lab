@@ -16,7 +16,15 @@ export function About() {
           <li>所有教學文字、例題、練習題、解答與數學圖形皆為本專案原創。</li>
           <li>外部教材（MIT OCW、OpenStax、3Blue1Brown、Paul's Online Notes 等）僅以連結方式推薦，不重製其內容；各資源授權標示於教材圖書館。</li>
           <li>OpenStax、MIT 等名稱與商標屬於其所有者。本站與這些機構沒有任何隸屬或背書關係。</li>
-          <li>程式碼與教材內容的正式授權尚待專案擁有者確認（見 Repository 的 ATTRIBUTIONS.md）。</li>
+          <li>
+            程式碼以 <strong>MIT</strong> 授權；教材內容（課程、題目、詳解、記憶卡、資源介紹）以{' '}
+            <a className="underline text-accent" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>{' '}
+            授權：可分享與改作，但須標示出處「Calculus Lab（CC-RKive）」、不得商業使用、改作須以相同授權分享。
+          </li>
+          <li>
+            授權全文見{' '}
+            <a className="underline text-accent" href="https://github.com/CC-RKive/calculus-lab/blob/main/LICENSE-CONTENT.md" target="_blank" rel="noopener noreferrer">Repository 的 LICENSE 與 LICENSE-CONTENT.md</a>。
+          </li>
         </ul>
       </section>
       <section className="card p-5 space-y-2">
