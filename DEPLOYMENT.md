@@ -1,0 +1,33 @@
+# DEPLOYMENT
+
+## 目前狀態（2026-12-11）
+- ✅ 本機建置與測試通過；本機 git repository 已初始化並 commit
+- ❌ 尚未建立 GitHub Repository、尚未推送、**網站尚未上線**
+- 原因：本機未安裝 GitHub CLI（gh），且建立 Public repository 需使用者確認
+
+## 預計位置
+- Repository：https://github.com/CC-RKive/calculus-lab
+- 網站：https://cc-rkive.github.io/calculus-lab/
+
+## 部署步驟
+1. 安裝並登入 gh（由使用者自行操作，請勿在對話中貼上密碼或 Token）：
+   ```bash
+   brew install gh
+   gh auth login
+   gh auth status   # 確認帳號為 CC-RKive
+   ```
+2. 建立 repository 並推送（確認可見性後）：
+   ```bash
+   gh repo create CC-RKive/calculus-lab --public --source . --remote origin --push
+   ```
+3. GitHub → Settings → Pages → Source 選 **GitHub Actions**（或 `gh api -X POST repos/CC-RKive/calculus-lab/pages -f build_type=workflow`）。
+4. 等待 `.github/workflows/deploy.yml` 完成，開啟網站驗證首頁、深層連結（`#/courses`）、實驗室、作答紀錄。
+
+## Workflow 摘要
+push / PR 到 main 時：`npm ci` → typecheck → lint → test → validate:content → build → Playwright（Chromium）→ 上傳 artifact → （僅 main push）deploy-pages。任何一步失敗都不會部署。權限最小化：預設 `contents: read`，deploy job 才有 `pages: write`、`id-token: write`。不需要任何 secret。
+
+## Private repository 注意
+GitHub Free 方案的 private repository 不支援 Pages；需 Pro / Team 等付費方案。
+
+## 回復
+Pages 會保留歷次 workflow；若新版有問題，可 revert commit 後再 push，或在 Actions 重新執行先前成功的 workflow。
